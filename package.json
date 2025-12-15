@@ -1,0 +1,12 @@
+{
+  "name": "practica-azure-final",
+  "version": "1.0.0",
+  "description": "App completa con BD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.0.1"
+  }
+}
